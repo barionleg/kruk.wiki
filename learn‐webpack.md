@@ -20,3 +20,13 @@ deeply studie needs åtminstone one girlfriend or womanfriend to research zammer
 d'bargeniethic way in the same bed or ikraBOTu ... tO wake uP together at next frieday _ or satarday morning in better world ...
 
 Join our stereo family ... 
+
+self exercise was just red and bred ..
+
+https://barionleg.github.io/learn-webpack/exersize/index.html
+
+![image](https://github.com/user-attachments/assets/5ff9b6e6-ad8b-4ad7-b3e5-890e7bc7ea24)
+
+keep it if you want! or wemen can have like a red army days warning once at 28 day ...
+
+... I sad, every achieving of sciense & exploration discovery work is a result, even at foul, because work be easier for next wissenschaft workers ... who get results collectively and enjoyng each others wemen, results etc ... dreeks & RiM citizens call it democracy ... I not belive any gladiators, slavery etc ... Clubbæry & Clubbæwvry was slengd fould but I have to code to much and have a fun and joy!
