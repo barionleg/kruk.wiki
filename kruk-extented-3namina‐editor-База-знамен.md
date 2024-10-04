@@ -1,6 +1,6 @@
 # [Welcome to the 3namina-editor wiki!](https://github.com/aibolem/3namina-editor/wiki)
 
-## extented kruk
+## extented kruk База знамен
 
 https://aibolem.github.io/3namina-editor/
 
