@@ -1,5 +1,4 @@
-[Welcome to the books wiki!
-](https://github.com/aibolem/books/wiki/)
+# [Welcome to the books wiki!](https://github.com/aibolem/books/wiki/)
 
 10 pages of old books to explore; for musicien;
 
@@ -13,4 +12,10 @@ https://aibolem.github.io/books/home/1
 
 ![image](https://github.com/user-attachments/assets/81d8cd76-5753-436c-b69b-53a486462316)
 
+https://vk.com/s/v1/doc/wsFKL5ubwQ9Tgq70rmWVXXaMFyf7ov8NUbaG4I3cDBqbsbWS0o4
 
+![image](https://github.com/user-attachments/assets/0dec65c6-9e5f-4d69-ba00-b2d62a7d5e50)
+
+https://aibolem.github.io/books/home/10
+
+![image](https://github.com/user-attachments/assets/8151fc8f-ab0e-4e11-ad61-dc689b68a97f)
