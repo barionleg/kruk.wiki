@@ -9,3 +9,8 @@ OBS! Subtitles translation from Physic Chemie Sky = Pycckuü not synchronised wi
 ![image](https://github.com/user-attachments/assets/37033be5-5004-4a50-b889-875e0b166b68)
 
 
+https://ru.wikipedia.org/wiki/Знаменное_пение
+
+... in ℞hÄiNTЭჼ houses old D'BA℞A3un
+
+![image](https://github.com/user-attachments/assets/2fcc180a-c41c-4011-8d44-e253fab14053)
