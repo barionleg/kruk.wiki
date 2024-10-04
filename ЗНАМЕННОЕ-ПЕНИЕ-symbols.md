@@ -17,4 +17,4 @@ https://ru.wikipedia.org/wiki/Знаменное_пение
 
 https://support.microsoft.com/ru-ru/office/вычисление-значений-в-сводной-таблице-11f41417-da80-435c-a5c6-b0185e59da77
 
-
+https://ru.wikipedia.org/wiki/Невменная_нотация
