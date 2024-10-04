@@ -14,3 +14,7 @@ https://ru.wikipedia.org/wiki/Знаменное_пение
 ... in ℞hÄiNTЭჼ houses old D'BA℞A3un
 
 ![image](https://github.com/user-attachments/assets/2fcc180a-c41c-4011-8d44-e253fab14053)
+
+https://support.microsoft.com/ru-ru/office/вычисление-значений-в-сводной-таблице-11f41417-da80-435c-a5c6-b0185e59da77
+
+
